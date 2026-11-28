@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b0e12">
+  <meta name="description" content="Private offline multi-market trading journal">
+  <title>TradeLedger — Trading Journal</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="TradeLedger home"><span class="brand-mark">T</span><span>TRADE<span class="muted">LEDGER</span><small>PRIVATE JOURNAL</small></span></a>
+      <div class="side-label">WORKSPACE</div>
+      <nav id="sideNav" class="nav-list"></nav>
+      <div class="sidebar-foot"><span class="status-dot"></span> Local device storage <small>Offline-ready · No cloud sync</small></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <div><div class="eyebrow">TRADING JOURNAL</div><h1 id="pageTitle">Dashboard</h1></div>
+        <div class="top-actions"><span class="local-pill"><span class="status-dot"></span> LOCAL ONLY</span><button class="btn btn-primary" data-go="add">＋ New trade</button></div>
+      </header>
+      <div id="content" class="content" aria-live="polite"></div>
+      <nav id="mobileNav" class="mobile-nav"></nav>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <dialog id="confirmDialog" class="dialog"><form method="dialog"><h3 id="confirmTitle">Confirm action</h3><p id="confirmText"></p><div class="dialog-actions"><button class="btn btn-ghost" value="cancel">Cancel</button><button id="confirmYes" class="btn btn-danger" value="yes">Continue</button></div></form></dialog>
+  <script src="./script.js"></script>
+</body>
+</html>
